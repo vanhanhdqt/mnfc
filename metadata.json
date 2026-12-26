@@ -1,0 +1,8 @@
+{
+  "name": "Suno Downloader Studio V1",
+  "description": "Ứng dụng phân tích liên kết, chuyển đổi định dạng âm thanh và quản lý kho lưu trữ tài nguyên âm nhạc Suno trên trình duyệt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
